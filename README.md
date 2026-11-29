@@ -14,25 +14,25 @@ x install ssm
 
 ## Code insight
 
-Total: **7,220** lines of code across **44** files in the top 5 languages.
+Total: **7,233** lines of code across **44** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 6,667 | 385 | 1,103 | 31 |
+| Go | 6,680 | 393 | 1,105 | 31 |
 | Sh | 410 | 27 | 61 | 4 |
 | Makefile | 107 | 9 | 30 | 2 |
 | Nix | 36 | 0 | 3 | 1 |
-| Markdown | 0 | 606 | 202 | 6 |
+| Markdown | 0 | 629 | 204 | 6 |
 
 ## OpenSSF Scorecard
 
-Overall score: **8.6 / 10**
+Overall score: **8.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (-1/10) — Found no human activity in the last 30 changesets
+- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Pinned-Dependencies** (4/10) — dependency not pinned by hash detected -- score normalized to 4
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -41,57 +41,57 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `2.6.0` (2026-06-05)
-- **Last commit**: 2026-11-23
+- **Latest**: `2.6.1` (2026-11-29)
+- **Last commit**: 2026-11-29
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 116 · **Forks**: 8 · **Open issues**: 19 · **Contributors**: 3
+- **Stars**: 116 · **Forks**: 8 · **Open issues**: 20 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 31 · **Merged PRs**: 151 · **Open PRs**: 7 · **Closed issues**: 12 · **Open issues**: 7 · **Commits**: 551
+- **Releases**: 32 · **Merged PRs**: 155 · **Open PRs**: 0 · **Closed issues**: 12 · **Open issues**: 8 · **Commits**: 505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 19 | 5 | 0 | 0 | 17 |
-| last60d | 2026-09-29 | 0 | 40 | 6 | 0 | 0 | 36 |
-| 90d | 2026-08-30 | 0 | 69 | 7 | 0 | 0 | 68 |
-| last180d | 2026-06-01 | 1 | 129 | 7 | 0 | 0 | 129 |
-| 360d | 2025-12-03 | 17 | 144 | 7 | 2 | 2 | 333 |
-| last720d | 2024-12-08 | 31 | 151 | 7 | 12 | 7 | 551 |
+| 30d | 2026-10-30 | 1 | 23 | 0 | 0 | 1 | 13 |
+| last60d | 2026-09-30 | 1 | 44 | 0 | 0 | 1 | 13 |
+| 90d | 2026-08-31 | 1 | 66 | 0 | 0 | 1 | 13 |
+| last180d | 2026-06-02 | 2 | 133 | 0 | 0 | 1 | 73 |
+| 360d | 2025-12-04 | 18 | 148 | 0 | 2 | 3 | 288 |
+| last720d | 2024-12-09 | 32 | 155 | 0 | 12 | 8 | 505 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [ssm_2.6.0_checksums.txt](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_checksums.txt) | 1.0 KiB | `other` |
-| [ssm_2.6.0_checksums.txt.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_checksums.txt.asc) | 228 B | `other` |
-| [ssm_2.6.0_darwin_all.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_darwin_all.tar.gz) | 21.7 MiB | `native/darwin/x64` |
-| [ssm_2.6.0_darwin_all.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_darwin_all.tar.gz.asc) | 228 B | `native/darwin/x64` |
-| [ssm_2.6.0_freebsd_arm64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_freebsd_arm64.tar.gz) | 10.0 MiB | `native/linux/arm64` |
-| [ssm_2.6.0_freebsd_arm64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_freebsd_arm64.tar.gz.asc) | 228 B | `other` |
-| [ssm_2.6.0_freebsd_x86_64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_freebsd_x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
-| [ssm_2.6.0_freebsd_x86_64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_freebsd_x86_64.tar.gz.asc) | 228 B | `other` |
-| [ssm_2.6.0_linux_amd64.deb](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_amd64.deb) | 10.9 MiB | `native/linux/x64` |
-| [ssm_2.6.0_linux_amd64.deb.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_amd64.deb.asc) | 228 B | `native/linux/x64` |
-| [ssm_2.6.0_linux_amd64.rpm](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_amd64.rpm) | 10.9 MiB | `native/linux/x64` |
-| [ssm_2.6.0_linux_amd64.rpm.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_amd64.rpm.asc) | 228 B | `native/linux/x64` |
-| [ssm_2.6.0_linux_arm64.deb](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_arm64.deb) | 10.0 MiB | `native/linux/arm64` |
-| [ssm_2.6.0_linux_arm64.deb.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_arm64.deb.asc) | 228 B | `native/linux/arm64` |
-| [ssm_2.6.0_linux_arm64.rpm](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_arm64.rpm) | 10.0 MiB | `native/linux/arm64` |
-| [ssm_2.6.0_linux_arm64.rpm.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_arm64.rpm.asc) | 228 B | `native/linux/arm64` |
-| [ssm_2.6.0_linux_arm64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_arm64.tar.gz) | 10.0 MiB | `native/linux/arm64` |
-| [ssm_2.6.0_linux_arm64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_arm64.tar.gz.asc) | 228 B | `native/linux/arm64` |
-| [ssm_2.6.0_linux_x86_64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
-| [ssm_2.6.0_linux_x86_64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_linux_x86_64.tar.gz.asc) | 228 B | `native/linux/x64` |
-| [ssm_2.6.0_openbsd_arm64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_openbsd_arm64.tar.gz) | 10.0 MiB | `native/linux/arm64` |
-| [ssm_2.6.0_openbsd_arm64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_openbsd_arm64.tar.gz.asc) | 228 B | `other` |
-| [ssm_2.6.0_openbsd_x86_64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_openbsd_x86_64.tar.gz) | 10.9 MiB | `native/linux/x64` |
-| [ssm_2.6.0_openbsd_x86_64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.0/ssm_2.6.0_openbsd_x86_64.tar.gz.asc) | 228 B | `other` |
+| [ssm_2.6.1_checksums.txt](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_checksums.txt) | 1.0 KiB | `other` |
+| [ssm_2.6.1_checksums.txt.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_checksums.txt.asc) | 228 B | `other` |
+| [ssm_2.6.1_darwin_all.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_darwin_all.tar.gz) | 23.5 MiB | `native/darwin/x64` |
+| [ssm_2.6.1_darwin_all.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_darwin_all.tar.gz.asc) | 228 B | `native/darwin/x64` |
+| [ssm_2.6.1_freebsd_arm64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_freebsd_arm64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
+| [ssm_2.6.1_freebsd_arm64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_freebsd_arm64.tar.gz.asc) | 228 B | `other` |
+| [ssm_2.6.1_freebsd_x86_64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_freebsd_x86_64.tar.gz) | 11.7 MiB | `native/linux/x64` |
+| [ssm_2.6.1_freebsd_x86_64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_freebsd_x86_64.tar.gz.asc) | 228 B | `other` |
+| [ssm_2.6.1_linux_amd64.deb](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_amd64.deb) | 11.7 MiB | `native/linux/x64` |
+| [ssm_2.6.1_linux_amd64.deb.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_amd64.deb.asc) | 228 B | `native/linux/x64` |
+| [ssm_2.6.1_linux_amd64.rpm](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_amd64.rpm) | 12.1 MiB | `native/linux/x64` |
+| [ssm_2.6.1_linux_amd64.rpm.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_amd64.rpm.asc) | 228 B | `native/linux/x64` |
+| [ssm_2.6.1_linux_arm64.deb](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_arm64.deb) | 10.8 MiB | `native/linux/arm64` |
+| [ssm_2.6.1_linux_arm64.deb.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_arm64.deb.asc) | 228 B | `native/linux/arm64` |
+| [ssm_2.6.1_linux_arm64.rpm](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_arm64.rpm) | 11.1 MiB | `native/linux/arm64` |
+| [ssm_2.6.1_linux_arm64.rpm.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_arm64.rpm.asc) | 228 B | `native/linux/arm64` |
+| [ssm_2.6.1_linux_arm64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_arm64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
+| [ssm_2.6.1_linux_arm64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_arm64.tar.gz.asc) | 228 B | `native/linux/arm64` |
+| [ssm_2.6.1_linux_x86_64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_x86_64.tar.gz) | 11.8 MiB | `native/linux/x64` |
+| [ssm_2.6.1_linux_x86_64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_x86_64.tar.gz.asc) | 228 B | `native/linux/x64` |
+| [ssm_2.6.1_openbsd_arm64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_openbsd_arm64.tar.gz) | 10.8 MiB | `native/linux/arm64` |
+| [ssm_2.6.1_openbsd_arm64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_openbsd_arm64.tar.gz.asc) | 228 B | `other` |
+| [ssm_2.6.1_openbsd_x86_64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_openbsd_x86_64.tar.gz) | 11.7 MiB | `native/linux/x64` |
+| [ssm_2.6.1_openbsd_x86_64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_openbsd_x86_64.tar.gz.asc) | 228 B | `other` |
 
 ## Improve this data
 
@@ -102,4 +102,4 @@ Install metadata for ssm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:36:08Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:11:08Z._
