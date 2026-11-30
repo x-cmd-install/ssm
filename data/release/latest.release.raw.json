@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 11308201,
       "digest": "sha256:85df9d5c24661a4d44d7044978700ab118ec3fe49b68560e3aae40a65efd22a0",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:55Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_arm64.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 12323803,
       "digest": "sha256:6093463ca46cfeb1c149958e83de781c6afce5b6bc65421949c14335a786b21d",
-      "download_count": 23,
+      "download_count": 30,
       "created_at": "2026-11-29T01:57:52Z",
       "updated_at": "2026-11-29T01:57:57Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_x86_64.tar.gz"
