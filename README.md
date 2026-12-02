@@ -37,22 +37,22 @@ Total: **7,233** lines of code across **44** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 116 · **Forks**: 8 · **Open issues**: 20 · **Contributors**: 3
+- **Stars**: 116 · **Forks**: 9 · **Open issues**: 20 · **Contributors**: 3
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 155 · **Open PRs**: 0 · **Closed issues**: 12 · **Open issues**: 8 · **Commits**: 505
+- **Releases**: 32 · **Merged PRs**: 155 · **Open PRs**: 2 · **Closed issues**: 12 · **Open issues**: 8 · **Commits**: 505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 23 | 0 | 0 | 1 | 13 |
-| last60d | 2026-10-02 | 1 | 44 | 0 | 0 | 1 | 13 |
-| 90d | 2026-09-02 | 1 | 66 | 0 | 0 | 1 | 13 |
-| last180d | 2026-06-04 | 2 | 127 | 0 | 0 | 1 | 73 |
-| 360d | 2025-12-06 | 18 | 148 | 0 | 2 | 3 | 288 |
-| last720d | 2024-12-11 | 32 | 155 | 0 | 12 | 8 | 505 |
+| 30d | 2026-11-02 | 1 | 19 | 2 | 0 | 1 | 13 |
+| last60d | 2026-10-03 | 1 | 44 | 2 | 0 | 1 | 13 |
+| 90d | 2026-09-03 | 1 | 66 | 2 | 0 | 1 | 13 |
+| last180d | 2026-06-05 | 2 | 127 | 2 | 0 | 1 | 73 |
+| 360d | 2025-12-07 | 18 | 148 | 2 | 2 | 3 | 288 |
+| last720d | 2024-12-12 | 32 | 155 | 2 | 12 | 8 | 505 |
 
 ## Release assets
 
@@ -92,4 +92,4 @@ Install metadata for ssm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:04:54Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:23:30Z._
