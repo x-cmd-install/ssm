@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 24591581,
       "digest": "sha256:d9aa69d153e746e27b38b272c04a40c58fc69a01768a86a3854eccb98a2ec607",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:58Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_darwin_all.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 12323803,
       "digest": "sha256:6093463ca46cfeb1c149958e83de781c6afce5b6bc65421949c14335a786b21d",
-      "download_count": 37,
+      "download_count": 40,
       "created_at": "2026-11-29T01:57:52Z",
       "updated_at": "2026-11-29T01:57:57Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_x86_64.tar.gz"
