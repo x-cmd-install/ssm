@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:563e1d0ad9b3c53a837d2a782202cd6c0e6089f29b8326c188a3f9f50c6ca703",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:52Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_darwin_all.tar.gz.asc"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:4ad1064bdc18791a7b1ea87cfe82ad4c2bdc6e5c95f63fdae26e8a0d664007bb",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:52Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_freebsd_arm64.tar.gz.asc"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:0ac851a7b163b4ac8e41cb3901c0df02cd9aec649c7050ba4fb170d213cade74",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:52Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_freebsd_x86_64.tar.gz.asc"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 12309556,
       "digest": "sha256:c2219dceb038a5274e2b67658e173ff709a3f5b1ccb86811941846b0907448e6",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:57Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_amd64.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:42f00f3e8be407378f05448156c30a749ca90f5b06080c06f05ef42443d8fdb0",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T01:57:52Z",
       "updated_at": "2026-11-29T01:57:52Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_amd64.rpm.asc"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 11290636,
       "digest": "sha256:763f19cf0f9e55156b3b3b7ab96b389e2ff2f91435e47d9f0464a6d7cdb7b018",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:56Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_arm64.deb"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 12323803,
       "digest": "sha256:6093463ca46cfeb1c149958e83de781c6afce5b6bc65421949c14335a786b21d",
-      "download_count": 40,
+      "download_count": 41,
       "created_at": "2026-11-29T01:57:52Z",
       "updated_at": "2026-11-29T01:57:57Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_x86_64.tar.gz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:e21291401a3e00b9d7d2be8019a07bdf5370ffde40ca285692a8d2032b682399",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:51Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_linux_x86_64.tar.gz.asc"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:5513fc23ee5134eaec4cad151134af9554fc2a51b472cd07e7cef379c827cfb5",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:51Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_openbsd_arm64.tar.gz.asc"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:dbd441a59f5e7c30d87e633431e99423f3309136e1312b6d47882255b4ae2b89",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-11-29T01:57:51Z",
       "updated_at": "2026-11-29T01:57:52Z",
       "browser_download_url": "https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_openbsd_x86_64.tar.gz.asc"
