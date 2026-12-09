@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 19 | 7 | 0 | 1 | 13 |
-| last60d | 2026-10-09 | 1 | 44 | 7 | 0 | 1 | 13 |
-| 90d | 2026-09-09 | 1 | 65 | 7 | 0 | 1 | 13 |
-| last180d | 2026-06-11 | 1 | 124 | 7 | 0 | 1 | 66 |
-| 360d | 2025-12-13 | 18 | 148 | 7 | 2 | 3 | 288 |
-| last720d | 2024-12-18 | 32 | 155 | 7 | 12 | 8 | 505 |
+| 30d | 2026-11-09 | 1 | 15 | 7 | 0 | 1 | 13 |
+| last60d | 2026-10-10 | 1 | 44 | 7 | 0 | 1 | 13 |
+| 90d | 2026-09-10 | 1 | 65 | 7 | 0 | 1 | 13 |
+| last180d | 2026-06-12 | 1 | 124 | 7 | 0 | 1 | 66 |
+| 360d | 2025-12-14 | 18 | 148 | 7 | 2 | 3 | 288 |
+| last720d | 2024-12-19 | 32 | 155 | 7 | 12 | 8 | 505 |
 
 ## Release assets
 
@@ -93,18 +93,6 @@ Lowest-scoring checks:
 | [ssm_2.6.1_openbsd_x86_64.tar.gz](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_openbsd_x86_64.tar.gz) | 11.7 MiB | `native/linux/x64` |
 | [ssm_2.6.1_openbsd_x86_64.tar.gz.asc](https://github.com/lfaoro/ssm/releases/download/2.6.1/ssm_2.6.1_openbsd_x86_64.tar.gz.asc) | 228 B | `other` |
 
-## Distribution status
-
-Reported by **33** distros on [repology.org](https://repology.org/project/ssm). **1** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.4.0` | ⚠️ outdated |
-| Debian 14 | `1.4.0` | ⚠️ outdated |
-| Debian 13 | `1.4.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.4.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.4.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for ssm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `ssm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -114,4 +102,4 @@ Install metadata for ssm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:59:19Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:03:24Z._
