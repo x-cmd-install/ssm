@@ -26,7 +26,7 @@ Total: **7,233** lines of code across **44** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.4 / 10**
+Overall score: **8.2 / 10**
 
 Lowest-scoring checks:
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 155 · **Open PRs**: 7 · **Closed issues**: 12 · **Open issues**: 8 · **Commits**: 505
+- **Releases**: 32 · **Merged PRs**: 155 · **Open PRs**: 11 · **Closed issues**: 12 · **Open issues**: 8 · **Commits**: 505
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 15 | 7 | 0 | 1 | 13 |
-| last60d | 2026-10-15 | 1 | 36 | 7 | 0 | 1 | 13 |
-| 90d | 2026-09-15 | 1 | 59 | 7 | 0 | 1 | 13 |
-| last180d | 2026-06-17 | 1 | 118 | 7 | 0 | 1 | 60 |
-| 360d | 2025-12-19 | 18 | 148 | 7 | 2 | 3 | 288 |
-| last720d | 2024-12-24 | 32 | 155 | 7 | 12 | 8 | 505 |
+| 30d | 2026-11-15 | 1 | 15 | 11 | 0 | 1 | 13 |
+| last60d | 2026-10-16 | 1 | 36 | 11 | 0 | 1 | 13 |
+| 90d | 2026-09-16 | 1 | 59 | 11 | 0 | 1 | 13 |
+| last180d | 2026-06-18 | 1 | 118 | 11 | 0 | 1 | 60 |
+| 360d | 2025-12-20 | 18 | 148 | 11 | 2 | 3 | 288 |
+| last720d | 2024-12-25 | 32 | 155 | 11 | 12 | 8 | 505 |
 
 ## Release assets
 
@@ -114,4 +114,4 @@ Install metadata for ssm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T13:54:37Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:25:29Z._
