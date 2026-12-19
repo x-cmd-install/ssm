@@ -14,11 +14,11 @@ x install ssm
 
 ## Code insight
 
-Total: **7,233** lines of code across **44** files in the top 5 languages.
+Total: **7,368** lines of code across **44** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 6,680 | 393 | 1,105 | 31 |
+| Go | 6,815 | 397 | 1,119 | 31 |
 | Sh | 410 | 27 | 61 | 4 |
 | Makefile | 107 | 9 | 30 | 2 |
 | Nix | 36 | 0 | 3 | 1 |
@@ -26,12 +26,12 @@ Total: **7,233** lines of code across **44** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.2 / 10**
+Overall score: **8.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (0/10) — Found 1/13 approved changesets -- score normalized to 0
 - **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.6.1` (2026-11-29)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-18
 - **Assets in release**: 24
 
 ## Popularity
 
-- **Stars**: 116 · **Forks**: 9 · **Open issues**: 20 · **Contributors**: 3
+- **Stars**: 116 · **Forks**: 9 · **Open issues**: 20 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 32 · **Merged PRs**: 155 · **Open PRs**: 11 · **Closed issues**: 12 · **Open issues**: 8 · **Commits**: 505
+- **Releases**: 32 · **Merged PRs**: 156 · **Open PRs**: 10 · **Closed issues**: 13 · **Open issues**: 7 · **Commits**: 507
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 10 | 11 | 0 | 1 | 13 |
-| last60d | 2026-10-19 | 1 | 31 | 11 | 0 | 1 | 13 |
-| 90d | 2026-09-19 | 1 | 59 | 11 | 0 | 1 | 13 |
-| last180d | 2026-06-21 | 1 | 118 | 11 | 0 | 1 | 60 |
-| 360d | 2025-12-23 | 18 | 148 | 11 | 2 | 3 | 288 |
-| last720d | 2024-12-28 | 32 | 155 | 11 | 12 | 8 | 505 |
+| 30d | 2026-11-19 | 1 | 11 | 10 | 0 | 1 | 14 |
+| last60d | 2026-10-20 | 1 | 32 | 10 | 0 | 1 | 14 |
+| 90d | 2026-09-20 | 1 | 60 | 10 | 0 | 1 | 14 |
+| last180d | 2026-06-22 | 1 | 116 | 10 | 0 | 1 | 61 |
+| 360d | 2025-12-24 | 18 | 149 | 10 | 3 | 2 | 289 |
+| last720d | 2024-12-29 | 32 | 156 | 10 | 13 | 7 | 507 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for ssm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:01:39Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T04:55:55Z._
