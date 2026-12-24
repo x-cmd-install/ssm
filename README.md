@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 4 | 10 | 0 | 1 | 15 |
-| last60d | 2026-10-24 | 1 | 33 | 10 | 0 | 1 | 15 |
-| 90d | 2026-09-24 | 1 | 55 | 10 | 0 | 1 | 15 |
-| last180d | 2026-06-26 | 1 | 117 | 10 | 0 | 1 | 59 |
-| 360d | 2025-12-28 | 18 | 150 | 10 | 4 | 1 | 290 |
-| last720d | 2025-01-02 | 32 | 157 | 10 | 14 | 6 | 510 |
+| 30d | 2026-11-24 | 1 | 4 | 10 | 0 | 1 | 15 |
+| last60d | 2026-10-25 | 1 | 33 | 10 | 0 | 1 | 15 |
+| 90d | 2026-09-25 | 1 | 55 | 10 | 0 | 1 | 15 |
+| last180d | 2026-06-27 | 1 | 117 | 10 | 0 | 1 | 59 |
+| 360d | 2025-12-29 | 18 | 150 | 10 | 4 | 1 | 290 |
+| last720d | 2025-01-03 | 32 | 157 | 10 | 14 | 6 | 510 |
 
 ## Release assets
 
@@ -102,4 +102,4 @@ Install metadata for ssm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:48:40Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:52:49Z._
